@@ -1,0 +1,72 @@
+[
+  {
+    "phrase": "Solo sé que no sé nada.",
+    "author": "Sócrates",
+    "img": "socrates"
+  },
+  {
+    "phrase": "El hombre es la medida de todas las cosas.",
+    "author": "Protágoras",
+    "img": "protagoras"
+  },
+  {
+    "phrase": "Pienso, luego existo.",
+    "author": "René Descartes",
+    "img": "descartes"
+  },
+  {
+    "phrase": "La vida sin reflexión no vale la pena ser vivida.",
+    "author": "Sócrates",
+    "img": "socrates"
+  },
+  {
+    "phrase": "El hombre nace libre, pero en todos lados está encadenado.",
+    "author": "Jean-Jacques Rousseau",
+    "img": "rousseau"
+  },
+  {
+    "phrase": "El conocimiento es poder.",
+    "author": "Francis Bacon",
+    "img": "bacon"
+  },
+  {
+    "phrase": "La felicidad depende de nosotros mismos.",
+    "author": "Aristóteles",
+    "img": "aristoteles"
+  },
+  {
+    "phrase": "No hay camino hacia la paz, la paz es el camino.",
+    "author": "Mahatma Gandhi",
+    "img": "gandhi"
+  },
+  {
+    "phrase": "El hombre está condenado a ser libre.",
+    "author": "Jean-Paul Sartre",
+    "img": "sartre"
+  },
+  {
+    "phrase": "La educación es el arma más poderosa que puedes usar para cambiar el mundo.",
+    "author": "Nelson Mandela",
+    "img": "mandela"
+  },
+  {
+    "phrase": "Lo que no nos mata nos hace más fuertes.",
+    "author": "Friedrich Nietzsche",
+    "img": "nietzsche"
+  },
+  {
+    "phrase": "El placer en el trabajo pone perfección en el trabajo.",
+    "author": "Aristóteles",
+    "img": "aristoteles"
+  },
+  {
+    "phrase": "El ignorante afirma, el sabio duda y reflexiona.",
+    "author": "Aristóteles",
+    "img": "aristoteles"
+  },
+  {
+    "phrase": "Vive como si fueras a morir mañana. Aprende como si fueras a vivir siempre.",
+    "author": "Mahatma Gandhi",
+    "img": "gandhi"
+  }
+]
